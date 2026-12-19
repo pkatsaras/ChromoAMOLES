@@ -4,140 +4,19 @@
         <PartImage x="0" y="0" width="450" height="450">
             <Image resource="dial" />
         </PartImage>
-
         <AnalogClock x="0" y="0" width="450" height="450">
             <HourHand resource="hour_hand" x="211" y="92" width="28" height="145"
-                pivotX="0.5" pivotY="0.965" tintColor="#D8DDE2" />
+                pivotX="0.5" pivotY="0.965" />
             <MinuteHand resource="minute_hand" x="215" y="55" width="20" height="185"
-                pivotX="0.5" pivotY="0.973" tintColor="#F2F4F5" />
+                pivotX="0.5" pivotY="0.973" />
             <SecondHand resource="second_hand" x="222" y="43" width="6" height="210"
-                pivotX="0.5" pivotY="0.90" tintColor="#FF6A00" />
+                pivotX="0.5" pivotY="0.90" />
         </AnalogClock>
-
         <PartDraw x="214" y="214" width="22" height="22">
             <Draw>
-                <Circle x="0" y="0" radius="11" color="#FF6A00" />
-                <Circle x="4" y="4" radius="7" color="#D9DEE3" />
+                <Circle x="11" y="11" radius="11" color="#FF6A00" />
+                <Circle x="11" y="11" radius="5" color="#D8DDE2" />
             </Draw>
         </PartDraw>
-
-        <ComplicationSlot slotId="1" supportedTypes="SHORT_TEXT LONG_TEXT EMPTY"
-            x="48" y="190" width="92" height="72">
-            <BoundingOval x="0" y="0" width="92" height="72" />
-            <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT" />
-            <Complication type="SHORT_TEXT">
-                <PartText x="0" y="0" width="92" height="72">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="24" color="#F2F4F5">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-            <Complication type="LONG_TEXT">
-                <PartText x="0" y="0" width="92" height="72">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="18" color="#F2F4F5">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-        </ComplicationSlot>
-
-        <ComplicationSlot slotId="2" supportedTypes="SHORT_TEXT LONG_TEXT EMPTY"
-            x="310" y="190" width="92" height="72">
-            <BoundingOval x="0" y="0" width="92" height="72" />
-            <DefaultProviderPolicy defaultSystemProvider="HEART_RATE" defaultSystemProviderType="SHORT_TEXT" />
-            <Complication type="SHORT_TEXT">
-                <PartText x="0" y="0" width="92" height="72">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="24" color="#F2F4F5">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-            <Complication type="LONG_TEXT">
-                <PartText x="0" y="0" width="92" height="72">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="18" color="#F2F4F5">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-        </ComplicationSlot>
-
-        <ComplicationSlot slotId="3" supportedTypes="SHORT_TEXT RANGED_VALUE EMPTY"
-            x="105" y="330" width="90" height="62">
-            <BoundingOval x="0" y="0" width="90" height="62" />
-            <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
-            <Complication type="SHORT_TEXT">
-                <PartText x="0" y="0" width="90" height="62">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="22" color="#D8DDE2">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-            <Complication type="RANGED_VALUE">
-                <PartText x="0" y="0" width="90" height="62">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="22" color="#D8DDE2">
-                            <Template><![CDATA[%s%%]]><Parameter expression="[COMPLICATION.RANGED_VALUE]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-        </ComplicationSlot>
-
-        <ComplicationSlot slotId="4" supportedTypes="SHORT_TEXT LONG_TEXT EMPTY"
-            x="255" y="330" width="90" height="62">
-            <BoundingOval x="0" y="0" width="90" height="62" />
-            <DefaultProviderPolicy defaultSystemProvider="DATE" defaultSystemProviderType="SHORT_TEXT" />
-            <Complication type="SHORT_TEXT">
-                <PartText x="0" y="0" width="90" height="62">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="18" color="#FF6A00">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-            <Complication type="LONG_TEXT">
-                <PartText x="0" y="0" width="90" height="62">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="16" color="#FF6A00">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-        </ComplicationSlot>
-
-        <ComplicationSlot slotId="5" supportedTypes="SHORT_TEXT LONG_TEXT EMPTY"
-            x="180" y="265" width="90" height="52">
-            <BoundingOval x="0" y="0" width="90" height="52" />
-            <Complication type="SHORT_TEXT">
-                <PartText x="0" y="0" width="90" height="52">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="18" color="#D8DDE2">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-            <Complication type="LONG_TEXT">
-                <PartText x="0" y="0" width="90" height="52">
-                    <Text>
-                        <Font family="SYNC_TO_DEVICE" size="16" color="#D8DDE2">
-                            <Template><![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" /></Template>
-                        </Font>
-                    </Text>
-                </PartText>
-            </Complication>
-        </ComplicationSlot>
     </Scene>
 </WatchFace>
