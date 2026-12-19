@@ -12,5 +12,13 @@
             <SecondHand resource="second_hand" x="222" y="43" width="6" height="210"
                 pivotX="0.5" pivotY="0.90" />
         </AnalogClock>
+
+        <ComplicationSlot x="150" y="355" width="150" height="48" slotId="4"
+            name="Date" displayName="Date" supportedTypes="SHORT_TEXT">
+            <BoundingBox x="150" y="355" width="150" height="48" />
+            <Complication type="SHORT_TEXT" />
+            <DefaultProviderPolicy defaultSystemProvider="DAY_AND_DATE"
+                defaultSystemProviderType="SHORT_TEXT" />
+        </ComplicationSlot>
     </Scene>
 </WatchFace>
