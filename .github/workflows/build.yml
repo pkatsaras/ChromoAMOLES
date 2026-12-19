@@ -1,26 +1,37 @@
-name: Build Chrono AMOLED
+name: Build and validate Chrono AMOLED
 on:
   push:
     branches: [ "main" ]
   workflow_dispatch:
 
 jobs:
-  build:
+  validate-and-build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout watch face
         uses: actions/checkout@v4
+
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
+
+      - name: Validate Watch Face Format XML with Google's validator
+        run: |
+          git clone --depth 1 https://github.com/google/watchface.git wff-tools
+          cd wff-tools/third_party/wff
+          ./gradlew :specification:validator:executable-jar
+          java -jar specification/validator/build/libs/wff-validator.jar 2 "$GITHUB_WORKSPACE/watchface/src/main/res/raw/watchface.xml"
+
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
+
       - name: Build debug APK
         run: gradle :watchface:assembleDebug
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
