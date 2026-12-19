@@ -16,7 +16,17 @@
         <ComplicationSlot x="150" y="355" width="150" height="48" slotId="4"
             name="Date" displayName="Date" supportedTypes="SHORT_TEXT">
             <BoundingBox x="150" y="355" width="150" height="48" />
-            <Complication type="SHORT_TEXT" />
+            <Complication type="SHORT_TEXT">
+                <PartText x="0" y="0" width="150" height="48">
+                    <Text align="CENTER">
+                        <Font family="SYNC_TO_DEVICE" size="22" color="#FFFFFFFF">
+                            <Template>
+                                <![CDATA[%s]]><Parameter expression="[COMPLICATION.TEXT]" />
+                            </Template>
+                        </Font>
+                    </Text>
+                </PartText>
+            </Complication>
             <DefaultProviderPolicy defaultSystemProvider="DAY_AND_DATE"
                 defaultSystemProviderType="SHORT_TEXT" />
         </ComplicationSlot>
